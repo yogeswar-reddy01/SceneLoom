@@ -1,0 +1,28 @@
+tap|నీళ్లకి birthday ఉందా?|Does water have a birthday?|क्या पानी का जन्मदिन है?
+sea|ఈ glassలో నీళ్లు ఎక్కడివి? సముద్రం నుంచా?|Where did this glass of water come from? The sea?|गिलास का पानी कहाँ से आया? समुद्र से?
+shower|మరి సముద్రం ఎలా నిండింది? వర్షం వల్లా?|But what filled the sea? Rain?|समुद्र कैसे भरा? बारिश से?
+kettle|ఆ వర్షానికి కావాల్సిన water vapor ఎక్కడిది?|Where did the water vapor for that rain come from?|बारिश की भाप कहाँ से आई?
+sea|నీళ్లు ఆవిరై మళ్లీ పడతాయి. కానీ మొదటి నీళ్లు?|Water evaporates and comes back. What about the first water?|पानी भाप बनकर लौटता है। पहला पानी कहाँ से आया?
+beads|ఒక్క చుక్కలోకి వెళ్దామా? వాటర్ ఫార్ములా తెలుసుగా?|Zoom into a drop. Remember the formula for water?|एक बूंद में झाँकें? पानी का सूत्र याद है?
+molecule|రెండు hydrogen atoms, ఒక్క oxygen atom. కలిస్తే?|Two hydrogen atoms and one oxygen atom. Together?|दो हाइड्रोजन परमाणु और एक ऑक्सीजन। साथ में?
+molecule|ఒక water molecule! మరి ఆ hydrogen ఎక్కడిది?|One water molecule! Where did the hydrogen come from?|पानी का एक अणु! हाइड्रोजन कहाँ से आई?
+cosmic|చాలావరకు బిగ్ బ్యాంగ్ తర్వాతే ఏర్పడింది. మరి oxygen?|Most formed soon after the Big Bang. What about oxygen?|अधिकतर बिग बैंग के बाद बनी। ऑक्सीजन का क्या?
+sunfire|పెద్ద stars లోపల! అక్కడి నుంచి బయటకొచ్చాక?|Inside massive stars! After oxygen escaped into space?|बड़े तारों के अंदर! बाहर निकलने के बाद क्या हुआ?
+cosmic|స్పేస్ లో కూడా నీటి అణువులు ఏర్పడ్డాయి. భూమి మీదకి ఎలా?|Water formed even in space. How did it reach Earth?|अंतरिक्ष में भी पानी बना। धरती पर कैसे आया?
+rocks|భూమిని తయారు చేసిన రాళ్లలో కూడా నీటి జాడలు. ఇంకేం?|Earth formed from material that included water. What else?|धरती बनाने वाली चट्टानों में भी पानी था। और क्या?
+rocks|కొన్ని asteroids కూడా నీటిని తెచ్చి ఉండొచ్చు. మరి అగ్నిపర్వతాలు?|Asteroids may have delivered some too. And volcanoes?|कुछ क्षुद्रग्रह भी पानी लाए होंगे। ज्वालामुखी?
+eruption|భూమి లోపలి నీరు ఆవిరిగా బయటకొచ్చింది. చల్లబడితే?|Water inside Earth escaped as vapor. As it cooled?|धरती का पानी भाप बनकर निकला। ठंडा हुआ तो?
+shower|వర్షం! కానీ ఇక్కడే ఒక twist ఉంది. ఏంటంటే...|Rain! But here's the twist. Ready?|बारिश! पर असली मोड़ जानते हैं?
+earthview|మన నీటిలో కొంత సూర్యుడికంటే పాతదై ఉండొచ్చు. నమ్ముతారా?|Some of our water may predate the Sun. Surprised?|कुछ पानी सूरज से भी पुराना हो सकता है। यकीन हुआ?
+tap|మరి ఈ glassకి ఎన్ని candles? కామెంట్ చేయండి!|How many candles for this glass? Tell us below!|इस गिलास के लिए कितनी मोमबत्तियाँ? बताइए!
+---
+iced|గ్లాస్ లీకవుతోందా?|Is this glass leaking?|गिलास लीक हो रहा है?
+beads|లోపల ఐస్ వాటర్. బయట చుక్కలు ఎలా వచ్చాయి?|Ice water inside. Why are there drops outside?|अंदर बर्फ का पानी। बाहर बूंदें कैसे आईं?
+wipe|ఒకే గ్లాస్ ని తుడిచినా మళ్లీ వస్తాయేంటి?|Wipe it dry. Why do the drops come back?|पोंछने पर भी बूंदें क्यों लौटती हैं?
+air|గాలిలో కనిపించని water vapor ఉందని తెలుసా?|Did you know air holds invisible water vapor?|हवा में अदृश्य जलवाष्प होती है। पता था?
+probe|గ్లాస్ దగ్గర గాలి చల్లబడుతుంది. ఎంతవరకు?|Air cools against the glass. How far?|गिलास के पास हवा कितनी ठंडी होती है?
+beads|డ్యూ పాయింట్ దాటితే? ఆవిరి చుక్కలవుతుంది!|Below the dew point? Vapor condenses into drops!|ओसांक से नीचे? भाप बूंदें बनती है!
+doubleglass|ఇప్పుడు రెండు గ్లాసులు. ఒకటే చల్లగా ఉంటే?|Take two glasses. What if only one is cold?|दो गिलास लें। सिर्फ़ एक ठंडा हो तो?
+iced|చల్లని దానిపైనే చుక్కలు! అంటే నీళ్లు ఎక్కడివి?|Drops on the cold one! Where did they come from?|ठंडे वाले पर बूंदें! कहाँ से आईं?
+dew|బయట నీళ్లు గాలిలోంచి వచ్చాయి. లీక్ కాదు!|From the air outside. No leak at all!|हवा से पानी आया। कोई रिसाव नहीं!
+iced|మీరు కూడా లీక్ అనుకున్నారా? కామెంట్ చేయండి!|Did you suspect a leak too? Comment below!|आपको भी रिसाव लगा था? बताइए!

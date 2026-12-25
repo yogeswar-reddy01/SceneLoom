@@ -1,0 +1,166 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Reel,Segoe UI,76,&H00FFFFFF,&H00FFFFFF,&H000D0905,&H75000000,-1,0,0,0,100,100,0,0,1,5,3,5,67,67,0,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.10,0:00:00.53,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Where{\r} was
+Dialogue: 0,0:00:00.53,0:00:00.85,Reel,,0,0,0,,{\pos(540,1382)}Where {\c&H45D9FF&}was{\r}
+Dialogue: 0,0:00:00.85,0:00:01.17,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}gold{\r} born?
+Dialogue: 0,0:00:01.17,0:00:01.76,Reel,,0,0,0,,{\pos(540,1382)}gold {\c&H45D9FF&}born?{\r}
+Dialogue: 0,0:00:01.88,0:00:02.11,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}We{\r} mine it
+Dialogue: 0,0:00:02.11,0:00:02.41,Reel,,0,0,0,,{\pos(540,1382)}We {\c&H45D9FF&}mine{\r} it
+Dialogue: 0,0:00:02.41,0:00:03.09,Reel,,0,0,0,,{\pos(540,1382)}We mine {\c&H45D9FF&}it{\r}
+Dialogue: 0,0:00:03.09,0:00:03.60,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}on{\r} Earth. But
+Dialogue: 0,0:00:03.60,0:00:03.76,Reel,,0,0,0,,{\pos(540,1382)}on {\c&H45D9FF&}Earth.{\r} But
+Dialogue: 0,0:00:03.76,0:00:03.94,Reel,,0,0,0,,{\pos(540,1382)}on Earth. {\c&H45D9FF&}But{\r}
+Dialogue: 0,0:00:03.94,0:00:04.14,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}it{\r} was born
+Dialogue: 0,0:00:04.14,0:00:04.33,Reel,,0,0,0,,{\pos(540,1382)}it {\c&H45D9FF&}was{\r} born
+Dialogue: 0,0:00:04.33,0:00:04.53,Reel,,0,0,0,,{\pos(540,1382)}it was {\c&H45D9FF&}born{\r}
+Dialogue: 0,0:00:04.53,0:00:04.87,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}in{\r} space!
+Dialogue: 0,0:00:04.87,0:00:05.36,Reel,,0,0,0,,{\pos(540,1382)}in {\c&H45D9FF&}space!{\r}
+Dialogue: 0,0:00:05.45,0:00:05.60,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Imagine{\r} a massive
+Dialogue: 0,0:00:05.60,0:00:05.77,Reel,,0,0,0,,{\pos(540,1382)}Imagine {\c&H45D9FF&}a{\r} massive
+Dialogue: 0,0:00:05.77,0:00:05.99,Reel,,0,0,0,,{\pos(540,1382)}Imagine a {\c&H45D9FF&}massive{\r}
+Dialogue: 0,0:00:05.99,0:00:06.31,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}star{\r} in the
+Dialogue: 0,0:00:06.31,0:00:06.66,Reel,,0,0,0,,{\pos(540,1382)}star {\c&H45D9FF&}in{\r} the
+Dialogue: 0,0:00:06.66,0:00:07.08,Reel,,0,0,0,,{\pos(540,1382)}star in {\c&H45D9FF&}the{\r}
+Dialogue: 0,0:00:07.08,0:00:07.37,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}final{\r} moments of
+Dialogue: 0,0:00:07.37,0:00:07.63,Reel,,0,0,0,,{\pos(540,1382)}final {\c&H45D9FF&}moments{\r} of
+Dialogue: 0,0:00:07.63,0:00:07.97,Reel,,0,0,0,,{\pos(540,1382)}final moments {\c&H45D9FF&}of{\r}
+Dialogue: 0,0:00:07.97,0:00:08.34,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}its{\r} life.
+Dialogue: 0,0:00:08.34,0:00:08.88,Reel,,0,0,0,,{\pos(540,1382)}its {\c&H45D9FF&}life.{\r}
+Dialogue: 0,0:00:08.96,0:00:09.18,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Its{\r} core can
+Dialogue: 0,0:00:09.18,0:00:09.39,Reel,,0,0,0,,{\pos(540,1382)}Its {\c&H45D9FF&}core{\r} can
+Dialogue: 0,0:00:09.39,0:00:09.60,Reel,,0,0,0,,{\pos(540,1382)}Its core {\c&H45D9FF&}can{\r}
+Dialogue: 0,0:00:09.60,0:00:09.85,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}collapse{\r} as the
+Dialogue: 0,0:00:09.85,0:00:10.54,Reel,,0,0,0,,{\pos(540,1382)}collapse {\c&H45D9FF&}as{\r} the
+Dialogue: 0,0:00:10.54,0:00:11.19,Reel,,0,0,0,,{\pos(540,1382)}collapse as {\c&H45D9FF&}the{\r}
+Dialogue: 0,0:00:11.19,0:00:11.32,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}outer{\r} layers
+Dialogue: 0,0:00:11.32,0:00:11.54,Reel,,0,0,0,,{\pos(540,1382)}outer {\c&H45D9FF&}layers{\r}
+Dialogue: 0,0:00:11.54,0:00:11.91,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}blast{\r} away.
+Dialogue: 0,0:00:11.91,0:00:12.60,Reel,,0,0,0,,{\pos(540,1382)}blast {\c&H45D9FF&}away.{\r}
+Dialogue: 0,0:00:12.69,0:00:13.08,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}What's{\r} left can
+Dialogue: 0,0:00:13.08,0:00:13.43,Reel,,0,0,0,,{\pos(540,1382)}What's {\c&H45D9FF&}left{\r} can
+Dialogue: 0,0:00:13.43,0:00:13.74,Reel,,0,0,0,,{\pos(540,1382)}What's left {\c&H45D9FF&}can{\r}
+Dialogue: 0,0:00:13.74,0:00:14.12,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}be{\r} an incredibly
+Dialogue: 0,0:00:14.12,0:00:14.49,Reel,,0,0,0,,{\pos(540,1382)}be {\c&H45D9FF&}an{\r} incredibly
+Dialogue: 0,0:00:14.49,0:00:14.86,Reel,,0,0,0,,{\pos(540,1382)}be an {\c&H45D9FF&}incredibly{\r}
+Dialogue: 0,0:00:14.86,0:00:15.20,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}dense{\r} neutron star.
+Dialogue: 0,0:00:15.20,0:00:15.56,Reel,,0,0,0,,{\pos(540,1382)}dense {\c&H45D9FF&}neutron{\r} star.
+Dialogue: 0,0:00:15.56,0:00:16.11,Reel,,0,0,0,,{\pos(540,1382)}dense neutron {\c&H45D9FF&}star.{\r}
+Dialogue: 0,0:00:16.21,0:00:16.47,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Now{\r} picture two
+Dialogue: 0,0:00:16.47,0:00:16.77,Reel,,0,0,0,,{\pos(540,1382)}Now {\c&H45D9FF&}picture{\r} two
+Dialogue: 0,0:00:16.77,0:00:17.03,Reel,,0,0,0,,{\pos(540,1382)}Now picture {\c&H45D9FF&}two{\r}
+Dialogue: 0,0:00:17.03,0:00:17.32,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}of{\r} those stellar
+Dialogue: 0,0:00:17.32,0:00:17.89,Reel,,0,0,0,,{\pos(540,1382)}of {\c&H45D9FF&}those{\r} stellar
+Dialogue: 0,0:00:17.89,0:00:18.27,Reel,,0,0,0,,{\pos(540,1382)}of those {\c&H45D9FF&}stellar{\r}
+Dialogue: 0,0:00:18.27,0:00:18.58,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}cores{\r} orbiting
+Dialogue: 0,0:00:18.58,0:00:18.90,Reel,,0,0,0,,{\pos(540,1382)}cores {\c&H45D9FF&}orbiting{\r}
+Dialogue: 0,0:00:18.90,0:00:19.29,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}each{\r} other.
+Dialogue: 0,0:00:19.29,0:00:19.92,Reel,,0,0,0,,{\pos(540,1382)}each {\c&H45D9FF&}other.{\r}
+Dialogue: 0,0:00:20.01,0:00:20.19,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}What{\r} if they
+Dialogue: 0,0:00:20.19,0:00:20.40,Reel,,0,0,0,,{\pos(540,1382)}What {\c&H45D9FF&}if{\r} they
+Dialogue: 0,0:00:20.40,0:00:20.62,Reel,,0,0,0,,{\pos(540,1382)}What if {\c&H45D9FF&}they{\r}
+Dialogue: 0,0:00:20.62,0:00:21.44,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}spiral{\r} closer, and
+Dialogue: 0,0:00:21.44,0:00:21.95,Reel,,0,0,0,,{\pos(540,1382)}spiral {\c&H45D9FF&}closer,{\r} and
+Dialogue: 0,0:00:21.95,0:00:22.17,Reel,,0,0,0,,{\pos(540,1382)}spiral closer, {\c&H45D9FF&}and{\r}
+Dialogue: 0,0:00:22.17,0:00:22.47,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}faster,{\r} and faster?
+Dialogue: 0,0:00:22.47,0:00:22.79,Reel,,0,0,0,,{\pos(540,1382)}faster, {\c&H45D9FF&}and{\r} faster?
+Dialogue: 0,0:00:22.79,0:00:23.28,Reel,,0,0,0,,{\pos(540,1382)}faster, and {\c&H45D9FF&}faster?{\r}
+Dialogue: 0,0:00:23.35,0:00:24.15,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Then{\r} they collide!
+Dialogue: 0,0:00:24.15,0:00:24.57,Reel,,0,0,0,,{\pos(540,1382)}Then {\c&H45D9FF&}they{\r} collide!
+Dialogue: 0,0:00:24.57,0:00:25.01,Reel,,0,0,0,,{\pos(540,1382)}Then they {\c&H45D9FF&}collide!{\r}
+Dialogue: 0,0:00:25.01,0:00:25.90,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Matter{\r} bursts out
+Dialogue: 0,0:00:25.90,0:00:26.25,Reel,,0,0,0,,{\pos(540,1382)}Matter {\c&H45D9FF&}bursts{\r} out
+Dialogue: 0,0:00:26.25,0:00:26.55,Reel,,0,0,0,,{\pos(540,1382)}Matter bursts {\c&H45D9FF&}out{\r}
+Dialogue: 0,0:00:26.55,0:00:26.86,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}into{\r} space.
+Dialogue: 0,0:00:26.86,0:00:27.36,Reel,,0,0,0,,{\pos(540,1382)}into {\c&H45D9FF&}space.{\r}
+Dialogue: 0,0:00:27.45,0:00:27.58,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}That{\r} flying debris
+Dialogue: 0,0:00:27.58,0:00:28.13,Reel,,0,0,0,,{\pos(540,1382)}That {\c&H45D9FF&}flying{\r} debris
+Dialogue: 0,0:00:28.13,0:00:28.70,Reel,,0,0,0,,{\pos(540,1382)}That flying {\c&H45D9FF&}debris{\r}
+Dialogue: 0,0:00:28.70,0:00:29.12,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}is{\r} packed
+Dialogue: 0,0:00:29.12,0:00:29.45,Reel,,0,0,0,,{\pos(540,1382)}is {\c&H45D9FF&}packed{\r}
+Dialogue: 0,0:00:29.45,0:00:29.84,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}with{\r} neutrons.
+Dialogue: 0,0:00:29.84,0:00:30.36,Reel,,0,0,0,,{\pos(540,1382)}with {\c&H45D9FF&}neutrons.{\r}
+Dialogue: 0,0:00:30.45,0:00:30.60,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Atomic{\r} nuclei capture
+Dialogue: 0,0:00:30.60,0:00:30.88,Reel,,0,0,0,,{\pos(540,1382)}Atomic {\c&H45D9FF&}nuclei{\r} capture
+Dialogue: 0,0:00:30.88,0:00:31.35,Reel,,0,0,0,,{\pos(540,1382)}Atomic nuclei {\c&H45D9FF&}capture{\r}
+Dialogue: 0,0:00:31.35,0:00:31.66,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}those{\r} neutrons in
+Dialogue: 0,0:00:31.66,0:00:31.95,Reel,,0,0,0,,{\pos(540,1382)}those {\c&H45D9FF&}neutrons{\r} in
+Dialogue: 0,0:00:31.95,0:00:32.26,Reel,,0,0,0,,{\pos(540,1382)}those neutrons {\c&H45D9FF&}in{\r}
+Dialogue: 0,0:00:32.26,0:00:32.64,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}rapid{\r} succession.
+Dialogue: 0,0:00:32.64,0:00:33.20,Reel,,0,0,0,,{\pos(540,1382)}rapid {\c&H45D9FF&}succession.{\r}
+Dialogue: 0,0:00:33.28,0:00:33.48,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Some{\r} of those
+Dialogue: 0,0:00:33.48,0:00:33.84,Reel,,0,0,0,,{\pos(540,1382)}Some {\c&H45D9FF&}of{\r} those
+Dialogue: 0,0:00:33.84,0:00:34.17,Reel,,0,0,0,,{\pos(540,1382)}Some of {\c&H45D9FF&}those{\r}
+Dialogue: 0,0:00:34.17,0:00:34.40,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}heavy{\r} nuclei gradually
+Dialogue: 0,0:00:34.40,0:00:34.84,Reel,,0,0,0,,{\pos(540,1382)}heavy {\c&H45D9FF&}nuclei{\r} gradually
+Dialogue: 0,0:00:34.84,0:00:35.72,Reel,,0,0,0,,{\pos(540,1382)}heavy nuclei {\c&H45D9FF&}gradually{\r}
+Dialogue: 0,0:00:35.72,0:00:36.39,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}transform{\r} into gold!
+Dialogue: 0,0:00:36.39,0:00:36.84,Reel,,0,0,0,,{\pos(540,1382)}transform {\c&H45D9FF&}into{\r} gold!
+Dialogue: 0,0:00:36.84,0:00:37.44,Reel,,0,0,0,,{\pos(540,1382)}transform into {\c&H45D9FF&}gold!{\r}
+Dialogue: 0,0:00:37.53,0:00:37.80,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Material{\r} like this
+Dialogue: 0,0:00:37.80,0:00:38.11,Reel,,0,0,0,,{\pos(540,1382)}Material {\c&H45D9FF&}like{\r} this
+Dialogue: 0,0:00:38.11,0:00:38.48,Reel,,0,0,0,,{\pos(540,1382)}Material like {\c&H45D9FF&}this{\r}
+Dialogue: 0,0:00:38.48,0:00:38.69,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}mixed{\r} into the
+Dialogue: 0,0:00:38.69,0:00:38.91,Reel,,0,0,0,,{\pos(540,1382)}mixed {\c&H45D9FF&}into{\r} the
+Dialogue: 0,0:00:38.91,0:00:39.16,Reel,,0,0,0,,{\pos(540,1382)}mixed into {\c&H45D9FF&}the{\r}
+Dialogue: 0,0:00:39.16,0:00:39.47,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}cloud{\r} that formed
+Dialogue: 0,0:00:39.47,0:00:39.77,Reel,,0,0,0,,{\pos(540,1382)}cloud {\c&H45D9FF&}that{\r} formed
+Dialogue: 0,0:00:39.77,0:00:40.05,Reel,,0,0,0,,{\pos(540,1382)}cloud that {\c&H45D9FF&}formed{\r}
+Dialogue: 0,0:00:40.05,0:00:40.37,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}our{\r} solar system.
+Dialogue: 0,0:00:40.37,0:00:40.71,Reel,,0,0,0,,{\pos(540,1382)}our {\c&H45D9FF&}solar{\r} system.
+Dialogue: 0,0:00:40.71,0:00:41.23,Reel,,0,0,0,,{\pos(540,1382)}our solar {\c&H45D9FF&}system.{\r}
+Dialogue: 0,0:00:41.32,0:00:41.52,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Those{\r} rocks came
+Dialogue: 0,0:00:41.52,0:00:41.88,Reel,,0,0,0,,{\pos(540,1382)}Those {\c&H45D9FF&}rocks{\r} came
+Dialogue: 0,0:00:41.88,0:00:42.26,Reel,,0,0,0,,{\pos(540,1382)}Those rocks {\c&H45D9FF&}came{\r}
+Dialogue: 0,0:00:42.26,0:00:42.77,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}together{\r} to form
+Dialogue: 0,0:00:42.77,0:00:43.84,Reel,,0,0,0,,{\pos(540,1382)}together {\c&H45D9FF&}to{\r} form
+Dialogue: 0,0:00:43.84,0:00:44.16,Reel,,0,0,0,,{\pos(540,1382)}together to {\c&H45D9FF&}form{\r}
+Dialogue: 0,0:00:44.16,0:00:44.54,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Earth,{\r} with
+Dialogue: 0,0:00:44.54,0:00:44.83,Reel,,0,0,0,,{\pos(540,1382)}Earth, {\c&H45D9FF&}with{\r}
+Dialogue: 0,0:00:44.83,0:00:45.03,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}gold{\r} inside!
+Dialogue: 0,0:00:45.03,0:00:45.47,Reel,,0,0,0,,{\pos(540,1382)}gold {\c&H45D9FF&}inside!{\r}
+Dialogue: 0,0:00:45.57,0:00:45.80,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Deep{\r} in rock,
+Dialogue: 0,0:00:45.80,0:00:46.06,Reel,,0,0,0,,{\pos(540,1382)}Deep {\c&H45D9FF&}in{\r} rock,
+Dialogue: 0,0:00:46.06,0:00:46.42,Reel,,0,0,0,,{\pos(540,1382)}Deep in {\c&H45D9FF&}rock,{\r}
+Dialogue: 0,0:00:46.42,0:00:46.67,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}hot{\r} fluids can
+Dialogue: 0,0:00:46.67,0:00:46.88,Reel,,0,0,0,,{\pos(540,1382)}hot {\c&H45D9FF&}fluids{\r} can
+Dialogue: 0,0:00:46.88,0:00:47.18,Reel,,0,0,0,,{\pos(540,1382)}hot fluids {\c&H45D9FF&}can{\r}
+Dialogue: 0,0:00:47.18,0:00:47.51,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}carry{\r} gold
+Dialogue: 0,0:00:47.51,0:00:47.90,Reel,,0,0,0,,{\pos(540,1382)}carry {\c&H45D9FF&}gold{\r}
+Dialogue: 0,0:00:47.90,0:00:48.34,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}through{\r} cracks.
+Dialogue: 0,0:00:48.34,0:00:48.95,Reel,,0,0,0,,{\pos(540,1382)}through {\c&H45D9FF&}cracks.{\r}
+Dialogue: 0,0:00:49.04,0:00:49.35,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}When{\r} conditions change,
+Dialogue: 0,0:00:49.35,0:00:49.79,Reel,,0,0,0,,{\pos(540,1382)}When {\c&H45D9FF&}conditions{\r} change,
+Dialogue: 0,0:00:49.79,0:00:50.49,Reel,,0,0,0,,{\pos(540,1382)}When conditions {\c&H45D9FF&}change,{\r}
+Dialogue: 0,0:00:50.49,0:00:50.88,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}gold{\r} can build
+Dialogue: 0,0:00:50.88,0:00:51.10,Reel,,0,0,0,,{\pos(540,1382)}gold {\c&H45D9FF&}can{\r} build
+Dialogue: 0,0:00:51.10,0:00:51.37,Reel,,0,0,0,,{\pos(540,1382)}gold can {\c&H45D9FF&}build{\r}
+Dialogue: 0,0:00:51.37,0:00:51.64,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}up{\r} there
+Dialogue: 0,0:00:51.64,0:00:51.89,Reel,,0,0,0,,{\pos(540,1382)}up {\c&H45D9FF&}there{\r}
+Dialogue: 0,0:00:51.89,0:00:52.32,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}in{\r} veins.
+Dialogue: 0,0:00:52.32,0:00:53.00,Reel,,0,0,0,,{\pos(540,1382)}in {\c&H45D9FF&}veins.{\r}
+Dialogue: 0,0:00:53.10,0:00:53.20,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Now{\r} melt that
+Dialogue: 0,0:00:53.20,0:00:53.30,Reel,,0,0,0,,{\pos(540,1382)}Now {\c&H45D9FF&}melt{\r} that
+Dialogue: 0,0:00:53.30,0:00:53.65,Reel,,0,0,0,,{\pos(540,1382)}Now melt {\c&H45D9FF&}that{\r}
+Dialogue: 0,0:00:53.65,0:00:54.01,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}gold{\r} and shape
+Dialogue: 0,0:00:54.01,0:00:54.30,Reel,,0,0,0,,{\pos(540,1382)}gold {\c&H45D9FF&}and{\r} shape
+Dialogue: 0,0:00:54.30,0:00:54.58,Reel,,0,0,0,,{\pos(540,1382)}gold and {\c&H45D9FF&}shape{\r}
+Dialogue: 0,0:00:54.58,0:00:54.82,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}it{\r} into
+Dialogue: 0,0:00:54.82,0:00:55.06,Reel,,0,0,0,,{\pos(540,1382)}it {\c&H45D9FF&}into{\r}
+Dialogue: 0,0:00:55.06,0:00:55.32,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}a{\r} ring.
+Dialogue: 0,0:00:55.32,0:00:55.74,Reel,,0,0,0,,{\pos(540,1382)}a {\c&H45D9FF&}ring.{\r}
+Dialogue: 0,0:00:55.84,0:00:55.99,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}A{\r} star in
+Dialogue: 0,0:00:55.99,0:00:56.25,Reel,,0,0,0,,{\pos(540,1382)}A {\c&H45D9FF&}star{\r} in
+Dialogue: 0,0:00:56.25,0:00:56.67,Reel,,0,0,0,,{\pos(540,1382)}A star {\c&H45D9FF&}in{\r}
+Dialogue: 0,0:00:56.67,0:00:57.36,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}your{\r} jewelry!
+Dialogue: 0,0:00:57.36,0:00:58.31,Reel,,0,0,0,,{\pos(540,1382)}your {\c&H45D9FF&}jewelry!{\r}
+Dialogue: 0,0:00:58.31,0:00:59.17,Reel,,0,0,0,,{\pos(540,1382)}{\c&H45D9FF&}Surprised?{\r} Comment below.
+Dialogue: 0,0:00:59.17,0:00:59.47,Reel,,0,0,0,,{\pos(540,1382)}Surprised? {\c&H45D9FF&}Comment{\r} below.
+Dialogue: 0,0:00:59.47,0:01:00.00,Reel,,0,0,0,,{\pos(540,1382)}Surprised? Comment {\c&H45D9FF&}below.{\r}

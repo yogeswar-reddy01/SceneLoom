@@ -1,0 +1,20 @@
+band|question|బంగారం ఎక్కడ పుట్టింది?|Where was gold born?|सोना कहाँ पैदा हुआ?
+mine|question|గనుల్లో దొరుకుతుంది కదా... అక్కడే అనుకుంటున్నారా?|You find it in mines. So, was it made there?|खदान में मिलता है। क्या वहीं बना था?
+ancient|reveal|మీ ఉంగరంలోని బంగారం... భూమి కంటే పాతది!|The gold in your ring is older than Earth itself!|आपकी अंगूठी का सोना धरती से भी पुराना है!
+giant|story|ఒక భారీ నక్షత్రం జీవితంలో చివరి క్షణాల్ని ఊహించండి.|Imagine a massive star in the final moments of its life.|एक विशाल तारे के आखिरी पलों की कल्पना कीजिए।
+collapse|impact|దాని మధ్య భాగం కుప్పకూలి... పై పొరలు పేలిపోవచ్చు.|Its core can collapse as the outer layers blast away.|उसका केंद्र सिकुड़ता है और बाहरी परतें फट सकती हैं।
+pulsar|reveal|మిగిలేది అత్యంత దట్టమైన న్యూట్రాన్ నక్షత్రం కావచ్చు.|What's left can be an incredibly dense neutron star.|पीछे एक बेहद घना न्यूट्रॉन तारा बच सकता है।
+binary|story|ఇప్పుడు అలాంటి రెండు నక్షత్రాలు ఒకదాని చుట్టూ మరొకటి తిరుగుతున్నాయి.|Now picture two of those stellar cores orbiting each other.|अब ऐसे दो तारे एक दूसरे का चक्कर लगा रहे हैं।
+spiral|question|అవి ఇంకా దగ్గరగా... ఇంకా వేగంగా తిరిగితే?|What if they spiral closer, and faster, and faster?|अगर वे और करीब आएँ और तेज़ घूमने लगें?
+nova|impact|చివరికి... రెండూ ఢీకొంటాయి! పదార్థం బయటికి చిమ్ముతుంది.|Then they collide! Matter bursts out into space.|फिर दोनों टकराते हैं! पदार्थ अंतरिक्ष में फैलता है।
+ejecta|reveal|ఈ పదార్థంలో న్యూట్రాన్లు చాలా ఎక్కువగా ఉంటాయి.|That flying debris is packed with neutrons.|इस पदार्थ में बहुत सारे न्यूट्रॉन होते हैं।
+catcher|story|అణు కేంద్రకాలు వాటిని చకచకా పట్టుకుంటాయి.|Atomic nuclei capture those neutrons in rapid succession.|परमाणु के नाभिक तेज़ी से न्यूट्रॉन पकड़ते हैं।
+decay|reveal|అలా బరువెక్కిన కొన్ని కేంద్రకాలు మారుతూ... బంగారంగా మారతాయి!|Some of those heavy nuclei gradually transform into gold!|इनमें से कुछ भारी नाभिक बदलकर सोना बन जाते हैं!
+stream|question|మరి ఆ బంగారం మన దగ్గరికి ఎలా వచ్చింది?|But how did that gold ever reach us?|पर वो सोना हमारे पास कैसे आया?
+nebula|story|ఇలాంటి పదార్థం మన సౌర కుటుంబం ఏర్పడిన మేఘంలో కలిసింది.|Material like this mixed into the cloud that formed our solar system.|ऐसा पदार्थ उस बादल में मिला जिससे हमारा सौरमंडल बना।
+accrete|story|అందులో దుమ్ము కణాలు అతుక్కుంటూ పెద్ద పెద్ద రాళ్లయ్యాయి.|Grains of dust stuck together, building bigger and bigger rocks.|धूल के कण जुड़ते गए और बड़ी चट्टानें बनीं।
+world|reveal|అవి కలుస్తూ భూమి ఏర్పడింది. అందులో బంగారం కూడా ఉంది!|Those rocks came together to form Earth, with gold inside!|उनसे मिलकर धरती बनी। उसमें सोना भी था!
+magma|story|రాళ్ల పగుళ్లలో వేడి ద్రవాలు బంగారాన్ని మోసుకెళ్తాయి.|Deep in rock, hot fluids can carry gold through cracks.|चट्टानों की दरारों में गर्म तरल सोना ले जाते हैं।
+crystal|reveal|పరిస్థితులు మారితే... అక్కడే బంగారం పొరలుగా పేరుకుపోవచ్చు.|When conditions change, gold can build up there in veins.|हालात बदलने पर वहीं सोना जम सकता है।
+forge|story|ఆ బంగారాన్ని కరిగించి ఉంగరం చేస్తే...|Now melt that gold and shape it into a ring.|उस सोने को पिघलाकर अंगूठी बनाएँ तो...
+band|question|మీ చేతిలో నక్షత్రాల కథే కదా? కామెంట్ చేయండి!|You're wearing a star's story. Surprised? Tell me below!|आपके हाथ में तारों की कहानी! क्या सोचा था? बताइए!

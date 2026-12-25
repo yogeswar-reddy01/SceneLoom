@@ -1,0 +1,31 @@
+# Voice options and billing safeguards
+
+Open a draft or existing project. In Narrator choose ElevenLabs · saved audio. Select one JSON array in shot order or one MP3 timestamp JSON per shot. Filenames are sorted numerically. Total file size is capped at 10 MB. Use unmodified responses from the [speech with timing endpoint](https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps) with audio_base64 and original alignment. A bare MP3 does not contain the required timestamps. The selected language must match the exact spoken text, including punctuation. Preview, save or export. Reattach changed lines as a complete set. Reusing the same project reuses saved references.
+
+The local server receives audio and alignment, temporarily writes the job and caches decoded speech under speech/eleven. This folder may retain audio after a project is trashed. No live ElevenLabs requests are made. Imported recordings keep their original delivery and pitch. Rate fitting, pause settings and captions still apply. Scripts and captions can use different languages. The default and existing English fallback are unchanged.
+
+## ElevenLabs
+
+The [MCP server](https://elevenlabs.io/docs/eleven-api/resources/mcp-server) is for assistant access and consumes workspace credits. SceneLoom uses the API response format. The request builder targets Eleven v3, which [supports Telugu](https://elevenlabs.io/docs/overview/models) with a 5,000-character per-request limit. The [Free plan](https://elevenlabs.io/pricing) lists 10,000 monthly credits, shared across products. The published v3 API rate is one credit per character. No available balance was checked. [Voice Library](https://elevenlabs.io/docs/overview/capabilities/voices) is unavailable via Free API. [Paid prepaid credits](https://elevenlabs.io/docs/overview/administration/pay-as-you-go) can exist even on Free. The [subscription response](https://elevenlabs.io/docs/api-reference/user/subscription/get) alone does not enforce a zero-spend request.
+
+Live synthesis is intentionally locked. No production transport, credentials or browser override exists. The adapter contract is exercised with mocks. Future activation requires separate approval, a restricted server credential, an eligible voice, policy and quota checks and a provider-enforced free-only guarantee that also excludes prepaid funds and auto top-ups. Do not use a client checkbox as proof. [Free output is noncommercial](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform) and sharing requires elevenlabs.io or 11.ai in the title. SceneLoom appends elevenlabs.io for saved imports. Starter lists commercial rights for eligible newly generated content. Upgrading later does not retroactively license Free output.
+
+## Alternatives
+
+- Installed [Hima Telugu](https://huggingface.co/Prahaladha/hima-tts-nano-te-ONNX) supports six voices. Bhavana and Karthik each have a second seeded take. These are variations of existing speakers. The card says license other. Verify commercial rights separately. [Piper Lessac](https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/lessac/medium/MODEL_CARD) is selectable offline in English. Check its linked license. Offline timing is estimated.
+- [AI4Bharat Indic Parler-TTS](https://huggingface.co/ai4bharat/indic-parler-tts) lists Apache 2.0, Telugu voices Prakash, Lalitha and Kiran, and a gated access agreement. Requires approved access, runtime and model setup. No hosted quota for local inference.
+- [Meta MMS Telugu](https://huggingface.co/facebook/mms-tts-tel) is CC BY-NC 4.0. Restrict to noncommercial evaluation and respect attribution.
+- [Sarvam Bulbul](https://docs.sarvam.ai/api/api-guides-tutorials/models/bulbul) supports Telugu. [Pricing](https://www.sarvam.ai/api-pricing) lists signup credits followed by metered usage. No integration or commercial clearance assumed.
+- Existing Edge speech remains network-based. Its availability does not establish commercial rights.
+
+Run python -m unittest test_voices using the existing workspace speech cache. The test uses cached MP3 data and simulated alignments. No credits or model downloads are required.
+
+## Cartesia Sindhu
+
+New Telugu projects prefer Sindhu. A saved project keeps its recorded speaker. Without explicit Free workspace configuration SceneLoom selects Shruti before processing any lines. If a configured request fails the job stops to avoid billing retries and mixed narrators.
+
+The [Telugu demo](https://cartesia.ai/languages/telugu) pairs Sindhu with voice ID 07bc462a-c644-49f1-baf7-82d5599131be and te_IN. Its recording model is undisclosed. SceneLoom targets [Sonic 3.6](https://docs.cartesia.ai/build-with-cartesia/tts-models/latest) with te and the [SSE API](https://docs.cartesia.ai/api-reference/tts/sse), version 2026-08-14. The worker checks the voice metadata before uncached requests, asks for original word times and mono 24 kHz PCM, validates transcript coverage, and caches completed responses in speech/sindhu. Cached audio persists after trashing a project. Delivery and pitch are automatic. Local tempo and pauses affect both audio and marks. Translated caption timing remains interpolated.
+
+[Free](https://cartesia.ai/pricing) includes 20,000 credits/month. [Metering](https://docs.cartesia.ai/pricing) is approximately one credit per character and preprocessing can change the total. Free use is [personal and noncommercial](https://cartesia.ai/terms). Preview, draft with generated visuals and export can each consume credits on uncached lines.
+
+Only after approval, confirm a dedicated Free workspace with no paid billing or overages. Set ASTRA_CARTESIA_FREE_KEY to its restricted server-side key with voice-read and TTS access and ASTRA_CARTESIA_MODE to verified-free-noncommercial-no-overages for that server session. Restart SceneLoom and refresh the page. Never enter the key in a topic or store it in project JSON. The mode is an operator confirmation, not automatic billing verification. Clear both variables and restart before changing plans. No admin key or OAuth is required. Use a short preview first. Confirm pronunciation and timestamps before a full export. No live validation has been performed.

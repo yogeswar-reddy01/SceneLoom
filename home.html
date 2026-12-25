@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SceneLoom — Reel workshop</title><link rel="stylesheet" href="/studio.css"><script src="/studio.js" defer></script></head>
+<body><header><div class="bar"><button class="brand flat" id="logo"><svg viewBox="0 0 44 44" width="38" fill="none"><rect width="44" height="44" rx="13" fill="#c2f375"/><path d="M9 32 20 9h5l10 23h-7l-6-15-6 15Z" fill="#182012"/><circle cx="22" cy="30" r="3" fill="#182012"/></svg>SceneLoom</button>
+<nav><button class="flat" id="videos">My videos</button><button class="flat" id="new">Create</button><button class="flat" id="trash">Trash</button></nav>
+<span class="local">●　Local studio</span><button class="cta" id="plus">＋　New reel</button></div></header>
+<main><div id="alert" role="status" hidden></div>
+<section id="library">
+<div class="heading"><div><small>YOUR WORKSPACE</small><h1 id="libTitle">My videos</h1></div><div class="tools"><input type="search" id="search" placeholder="Search titles…" aria-label="Search titles"><select id="filter" aria-label="Filter status"><option>All statuses</option><option>Ready</option><option>Draft</option><option>Rendering</option><option>Failed</option></select></div></div>
+<div id="feature"></div><div class="row space"><h2 id="total"></h2><small>NEWEST FIRST</small></div><div id="gallery"></div></section>
+<section id="desk" hidden>
+<div class="heading"><div><button class="flat minor" id="back">←　My videos</button><h1 id="heading">Create a reel</h1></div><div class="tools" id="editActions"><button id="save">Save draft</button><button class="cta" id="export">Export reel ↗</button></div></div>
+<div class="split"><div>
+<div class="panel" id="brief"><div class="row space"><h2>Start your story</h2><select id="template" aria-label="Template"></select></div>
+<div class="seg" id="modes"><button data-mode="topic">Topic</button><button data-mode="script">Script</button><button data-mode="url">Web article</button><button data-mode="pdf">PDF</button></div>
+<label id="question">Topic or question<input id="topic" maxlength="350" placeholder="Gold ela, ekkada thayyaraithundhi?"></label>
+<label id="scriptWrap" hidden>Narration · one shot per line<textarea id="script" rows="6" placeholder="Write in Telugu or English. Keep the first question short."></textarea></label>
+<label id="pdfWrap" hidden>Text PDF · up to 8 MB<input type="file" id="pdf" accept="application/pdf"></label>
+<div class="row" id="example"><button class="flat minor" id="water">Water origins · 60s</button><button class="flat minor" id="glass">Cold glass · 30s</button><button class="flat minor" id="try">Gold · 60s</button></div>
+<label class="check"><input id="fresh" type="checkbox"> Fresh story · Gemini generates new 3D cutaways from narration timing on Generate</label>
+<label class="check"><input id="dynamic" type="checkbox"> Dynamic scenes · new local photos and animated 3D designs per spoken claim (experimental, Gemini topic mode, slower)</label>
+<div class="fields"><label>Duration<select id="duration"><option value="30">30 seconds</option><option value="60" selected>60 seconds</option><option value="90">90 seconds</option></select></label><label>Format<select id="format"><option>9:16 · 1080 × 1920</option></select></label></div>
+<label>Script, visual planning & translation<select id="engine"><option value="local">Local · Qwen</option></select></label>
+<div id="google" hidden><p class="hint">Gemini receives your topic, research extracts or imported text for writing and translation. Use only a Google AI Studio Free Tier project with billing disabled. SceneLoom cannot check billing. Free-tier inputs may be used to improve Google products.</p>
+<label class="check"><input type="checkbox" id="free"> I verified this project is on the Free Tier with billing off.</label>
+<div class="row"><button id="connect">Test & connect</button><button id="forget">Disconnect</button><span id="keyState" role="status"></span></div></div></div>
+<div class="panel"><h2>Voice & subtitles</h2><div class="fields">
+<label>Voice language<select id="voice"><option value="te">Telugu · తెలుగు</option><option value="en">English</option></select></label>
+<label>Narrator<select id="speaker"></select></label>
+<label>Delivery<select id="delivery"><option value="natural">Natural</option><option value="storyteller">Storyteller</option><option value="energetic">Energetic</option><option value="documentary">Documentary</option></select></label>
+<label>Pause after a line<select id="pause"><option value="0">Automatic</option><option value="120">Short · 120 ms</option><option value="250">Medium · 250 ms</option><option value="400">Long · 400 ms</option></select></label>
+<label>Speed <output id="paceLabel">1.00×</output><input type="range" id="pace" min="-15" max="20" step="5" value="0"></label>
+<label>Pitch <output id="pitchLabel">0</output><input type="range" min="-15" max="15" id="pitch" step="1" value="0"></label>
+<label>Subtitle language<select id="sub"><option value="te">Telugu · తెలుగు</option><option value="hi">Hindi · हिन्दी</option><option value="en">English</option><option value="off">Off</option></select></label>
+<label>Highlight<select id="caption"><option value="gold">Marigold</option><option value="mint">Mint</option><option value="sky">Sky</option><option value="pink">Rose</option></select></label>
+</div>
+<p class="hint" id="speakerNote"></p>
+<details id="cartPanel"><summary>Connect Cartesia · Sindhu</summary>
+<p class="hint">SceneLoom checks voice access only. Confirm billing in Cartesia first. Free is for personal, noncommercial use. Previews and renders use credits.</p>
+<label class="check"><input id="cartFree" type="checkbox">I verified this is a Free workspace without paid billing or overages.</label>
+<div class="row"><button id="cartConnect">Connect Cartesia</button><button id="cartForget">Disconnect</button><span id="cartStatus" role="status"></span></div></details>
+<details id="elevenPanel">
+<summary>ElevenLabs · noncommercial Free plan</summary>
+<p class="hint">Live generation is locked. A Free account can also have a paid balance. Voice Library voices are unavailable on Free API. Free output requires elevenlabs.io or 11.ai in the published title. Commercial use needs a paid license.</p>
+<label id="elevenUpload" hidden>Existing MP3 timestamp JSON files, one per shot in filename order or one JSON array. Use only recordings you can use. Stored locally.<input type="file" id="elevenFiles" accept=".json" multiple></label>
+</details>
+<div class="row"><button id="preview">▷　Voice sample · 5s</button><button id="resetVoice" class="flat minor">Reset tuning</button><label class="check"><input type="checkbox" id="music" checked> Music & sound effects</label></div>
+<audio controls id="sound" hidden></audio>
+<details><summary>Caption layout</summary><div class="fields"><label>Position<select id="position"><option value="lower">Lower · 72%</option><option value="middle">Center</option><option value="upper">Top</option></select></label><label>Size<select id="scale"><option value="0">Standard</option><option value="-12">Compact</option><option value="10">Large</option></select></label><label>Font<select id="font"><option>Auto</option><option>Nirmala UI</option></select></label></div></details></div>
+<div class="panel"><h2>Studio lighting</h2><div id="swatches" class="row"></div><div class="row"><input type="color" id="accent" aria-label="Accent color" value="#ffae43"><input id="styleName" placeholder="Name your lighting preset" maxlength="25"><button id="saveStyle">Save preset</button></div></div>
+<div id="createActions" class="row"><button id="draft">Draft script</button><button class="cta" id="auto">Generate reel　→</button></div>
+<div id="shots"><div class="row space"><h2>Storyboard</h2><span id="count"></span></div>
+<p class="hint">Pick a 3D object and edit its motion. Use fast, slow, reverse or close before the • symbol. The text after it is your shot note. Check translations after changing narration.</p><div id="timeline"></div><div id="grid"></div></div></div>
+<aside><div class="panel monitor"><div class="row space"><small id="previewTitle">STYLE PREVIEW</small><small>9 : 16</small></div><video id="player" controls playsinline></video><p id="notice"></p><div id="files"></div></div>
+<div id="publish" class="panel"><div class="row space"><h2>Post copy</h2><button id="copy">Copy</button></div><textarea id="post" rows="6" aria-label="Post copy"></textarea><details><summary>Research notes</summary><div id="sources"></div></details></div>
+</aside></div></section>
+</main><dialog id="confirm"><h2>Move this project to Trash?</h2><p>All saved exports stay available if you restore it.</p><form method="dialog" class="row"><button value="cancel">Cancel</button><button value="delete" class="cta">Move to Trash</button></form></dialog></body></html>

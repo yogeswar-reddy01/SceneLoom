@@ -1,0 +1,189 @@
+[
+  {
+    "object": "band",
+    "mood": "question",
+    "te": "బంగారం ఎక్కడ పుట్టింది?",
+    "en": "Where was gold born?",
+    "hi": "सोना कहाँ पैदा हुआ?",
+    "seconds": 1.8,
+    "prompt": "band • Where was gold born?",
+    "take": 0,
+    "scene": 1
+  },
+  {
+    "object": "mine",
+    "mood": "question",
+    "te": "గనుల్లో దొరుకుతుంది. కానీ పుట్టింది మాత్రం అంతరిక్షంలో!",
+    "en": "We mine it on Earth. But it was born in space!",
+    "hi": "सोना खदानों में मिलता है, पर पैदा अंतरिक्ष में हुआ!",
+    "seconds": 3.56,
+    "prompt": "mine • We mine it on Earth. But it was born in space!",
+    "take": 0,
+    "scene": 1
+  },
+  {
+    "object": "giant",
+    "mood": "story",
+    "te": "ఒక భారీ నక్షత్రం జీవితంలో చివరి క్షణాల్ని ఊహించండి.",
+    "en": "Imagine a massive star in the final moments of its life.",
+    "hi": "एक विशाल तारे के आखिरी पलों की कल्पना कीजिए।",
+    "seconds": 3.52,
+    "prompt": "giant • Imagine a massive star in the final moments of its life.",
+    "take": 0,
+    "scene": 1
+  },
+  {
+    "object": "collapse",
+    "mood": "impact",
+    "te": "దాని మధ్య భాగం కుప్పకూలి... పై పొరలు పేలిపోవచ్చు.",
+    "en": "Its core can collapse as the outer layers blast away.",
+    "hi": "उसका केंद्र सिकुड़ता है और बाहरी परतें फट सकती हैं।",
+    "seconds": 3.72,
+    "prompt": "collapse • Its core can collapse as the outer layers blast away.",
+    "take": 0,
+    "scene": 2
+  },
+  {
+    "object": "pulsar",
+    "mood": "reveal",
+    "te": "మిగిలేది అత్యంత దట్టమైన న్యూట్రాన్ నక్షత్రం కావచ్చు.",
+    "en": "What's left can be an incredibly dense neutron star.",
+    "hi": "पीछे एक बेहद घना न्यूट्रॉन तारा बच सकता है।",
+    "seconds": 3.52,
+    "prompt": "pulsar • What's left can be an incredibly dense neutron star.",
+    "take": 0,
+    "scene": 2
+  },
+  {
+    "object": "binary",
+    "mood": "story",
+    "te": "ఇప్పుడు అలాంటి రెండు నక్షత్రాలు ఒకదాని చుట్టూ మరొకటి తిరుగుతున్నాయి.",
+    "en": "Now picture two of those stellar cores orbiting each other.",
+    "hi": "अब ऐसे दो तारे एक दूसरे का चक्कर लगा रहे हैं।",
+    "seconds": 3.8,
+    "prompt": "binary • Now picture two of those stellar cores orbiting each other.",
+    "take": 0,
+    "scene": 3
+  },
+  {
+    "object": "spiral",
+    "mood": "question",
+    "te": "అవి ఇంకా దగ్గరగా... ఇంకా వేగంగా తిరిగితే?",
+    "en": "What if they spiral closer, and faster, and faster?",
+    "hi": "अगर वे और करीब आएँ और तेज़ घूमने लगें?",
+    "seconds": 3.36,
+    "prompt": "spiral • What if they spiral closer, and faster, and faster?",
+    "take": 0,
+    "scene": 3
+  },
+  {
+    "object": "nova",
+    "mood": "impact",
+    "te": "చివరికి... రెండూ ఢీకొంటాయి! పదార్థం బయటికి చిమ్ముతుంది.",
+    "en": "Then they collide! Matter bursts out into space.",
+    "hi": "फिर दोनों टकराते हैं! पदार्थ अंतरिक्ष में फैलता है।",
+    "seconds": 4.08,
+    "prompt": "nova • Then they collide! Matter bursts out into space.",
+    "take": 0,
+    "scene": 4
+  },
+  {
+    "object": "ejecta",
+    "mood": "reveal",
+    "te": "ఈ పదార్థంలో న్యూట్రాన్లు చాలా ఎక్కువగా ఉంటాయి.",
+    "en": "That flying debris is packed with neutrons.",
+    "hi": "इस पदार्थ में बहुत सारे न्यूट्रॉन होते हैं।",
+    "seconds": 3.0,
+    "prompt": "ejecta • That flying debris is packed with neutrons.",
+    "take": 0,
+    "scene": 4
+  },
+  {
+    "object": "catcher",
+    "mood": "story",
+    "te": "అణు కేంద్రకాలు వాటిని చకచకా పట్టుకుంటాయి.",
+    "en": "Atomic nuclei capture those neutrons in rapid succession.",
+    "hi": "परमाणु के नाभिक तेज़ी से न्यूट्रॉन पकड़ते हैं।",
+    "seconds": 2.84,
+    "prompt": "catcher • Atomic nuclei capture those neutrons in rapid succession.",
+    "take": 0,
+    "scene": 5
+  },
+  {
+    "object": "decay",
+    "mood": "reveal",
+    "te": "అలా బరువెక్కిన కొన్ని కేంద్రకాలు మారుతూ... బంగారంగా మారతాయి!",
+    "en": "Some of those heavy nuclei gradually transform into gold!",
+    "hi": "इनमें से कुछ भारी नाभिक बदलकर सोना बन जाते हैं!",
+    "seconds": 4.24,
+    "prompt": "decay • Some of those heavy nuclei gradually transform into gold!",
+    "take": 0,
+    "scene": 5
+  },
+  {
+    "object": "nebula",
+    "mood": "story",
+    "te": "ఇలాంటి పదార్థం మన సౌర కుటుంబం ఏర్పడిన మేఘంలో కలిసింది.",
+    "en": "Material like this mixed into the cloud that formed our solar system.",
+    "hi": "ऐसा पदार्थ उस बादल में मिला जिससे हमारा सौरमंडल बना।",
+    "seconds": 3.8,
+    "prompt": "nebula • Material like this mixed into the cloud that formed our solar system.",
+    "take": 0,
+    "scene": 6
+  },
+  {
+    "object": "world",
+    "mood": "reveal",
+    "te": "అవి కలుస్తూ భూమి ఏర్పడింది. అందులో బంగారం కూడా ఉంది!",
+    "en": "Those rocks came together to form Earth, with gold inside!",
+    "hi": "उनसे मिलकर धरती बनी। उसमें सोना भी था!",
+    "seconds": 4.24,
+    "prompt": "world • Those rocks came together to form Earth, with gold inside!",
+    "take": 0,
+    "scene": 6
+  },
+  {
+    "object": "magma",
+    "mood": "story",
+    "te": "రాళ్ల పగుళ్లలో వేడి ద్రవాలు బంగారాన్ని మోసుకెళ్తాయి.",
+    "en": "Deep in rock, hot fluids can carry gold through cracks.",
+    "hi": "चट्टानों की दरारों में गर्म तरल सोना ले जाते हैं।",
+    "seconds": 3.48,
+    "prompt": "magma • Deep in rock, hot fluids can carry gold through cracks.",
+    "take": 0,
+    "scene": 7
+  },
+  {
+    "object": "crystal",
+    "mood": "reveal",
+    "te": "పరిస్థితులు మారితే... అక్కడే బంగారం పొరలుగా పేరుకుపోవచ్చు.",
+    "en": "When conditions change, gold can build up there in veins.",
+    "hi": "हालात बदलने पर वहीं सोना जम सकता है।",
+    "seconds": 4.04,
+    "prompt": "crystal • When conditions change, gold can build up there in veins.",
+    "take": 0,
+    "scene": 7
+  },
+  {
+    "object": "forge",
+    "mood": "story",
+    "te": "ఆ బంగారాన్ని కరిగించి ఉంగరం చేస్తే...",
+    "en": "Now melt that gold and shape it into a ring.",
+    "hi": "उस सोने को पिघलाकर अंगूठी बनाएँ तो...",
+    "seconds": 2.76,
+    "prompt": "forge • Now melt that gold and shape it into a ring.",
+    "take": 0,
+    "scene": 8
+  },
+  {
+    "object": "pendant",
+    "mood": "question",
+    "te": "మీ నగలో నక్షత్రాల కథ! ఊహించారా? కామెంట్ చేయండి.",
+    "en": "A star in your jewelry! Surprised? Comment below.",
+    "hi": "आपके गहने में तारों की कहानी! हैरान हुए? बताइए।",
+    "seconds": 4.24,
+    "prompt": "pendant • A star in your jewelry! Surprised? Comment below.",
+    "take": 0,
+    "scene": 8
+  }
+]

@@ -1,0 +1,1054 @@
+[
+  {
+    "object": "band",
+    "mood": "question",
+    "te": "బంగారం ఎక్కడ పుట్టింది?",
+    "en": "Where was gold born?",
+    "hi": "सोना कहाँ पैदा हुआ?",
+    "seconds": 1.8,
+    "prompt": "band • Where was gold born?",
+    "take": 0,
+    "scene": 1,
+    "start": 0.0,
+    "end": 1.8,
+    "rate": 0.84,
+    "words": [
+      {
+        "text": "Where",
+        "start": 0.13827380952380952,
+        "end": 0.40087261904761906
+      },
+      {
+        "text": "was",
+        "start": 0.43008928571428573,
+        "end": 0.6343547619047619
+      },
+      {
+        "text": "gold",
+        "start": 0.6489380952380953,
+        "end": 0.9990869047619048
+      },
+      {
+        "text": "born",
+        "start": 1.0282535714285714,
+        "end": 1.5534511904761907
+      }
+    ]
+  },
+  {
+    "object": "mine",
+    "mood": "question",
+    "te": "గనుల్లో దొరుకుతుంది. కానీ పుట్టింది మాత్రం అంతరిక్షంలో!",
+    "en": "We mine it on Earth. But it was born in space!",
+    "hi": "सोना खदानों में मिलता है, पर पैदा अंतरिक्ष में हुआ!",
+    "seconds": 3.56,
+    "prompt": "mine • We mine it on Earth. But it was born in space!",
+    "take": 0,
+    "scene": 1,
+    "start": 1.8,
+    "end": 5.36,
+    "rate": 1.0516502808988764,
+    "words": [
+      {
+        "text": "We",
+        "start": 1.8941377583386199,
+        "end": 2.0572937077226134
+      },
+      {
+        "text": "mine",
+        "start": 2.0805904256953025,
+        "end": 2.336973184200861
+      },
+      {
+        "text": "it",
+        "start": 2.3602699021735503,
+        "end": 2.453495760408668
+      },
+      {
+        "text": "on",
+        "start": 2.476793429267804,
+        "end": 2.6049643644619547
+      },
+      {
+        "text": "Earth",
+        "start": 2.6283010196654537,
+        "end": 2.9895579953924747
+      },
+      {
+        "text": "But",
+        "start": 3.804309834062302,
+        "end": 3.97911414243264
+      },
+      {
+        "text": "it",
+        "start": 4.002410860405329,
+        "end": 4.0956367186404465
+      },
+      {
+        "text": "was",
+        "start": 4.118934387499583,
+        "end": 4.293738695869921
+      },
+      {
+        "text": "born",
+        "start": 4.305387054856265,
+        "end": 4.55008151714467
+      },
+      {
+        "text": "in",
+        "start": 4.561769813361824,
+        "end": 4.643347312610597
+      },
+      {
+        "text": "space",
+        "start": 4.666644981469735,
+        "end": 5.179370561250042
+      }
+    ]
+  },
+  {
+    "object": "giant",
+    "mood": "story",
+    "te": "ఒక భారీ నక్షత్రం జీవితంలో చివరి క్షణాల్ని ఊహించండి.",
+    "en": "Imagine a massive star in the final moments of its life.",
+    "hi": "एक विशाल तारे के आखिरी पलों की कल्पना कीजिए।",
+    "seconds": 3.52,
+    "prompt": "giant • Imagine a massive star in the final moments of its life.",
+    "take": 0,
+    "scene": 1,
+    "start": 5.36,
+    "end": 8.88,
+    "rate": 0.9524147727272727,
+    "words": [
+      {
+        "text": "Imagine",
+        "start": 5.464996271439225,
+        "end": 5.989977628635347
+      },
+      {
+        "text": "a",
+        "start": 6.016226696495153,
+        "end": 6.068724832214765
+      },
+      {
+        "text": "massive",
+        "start": 6.081849366144668,
+        "end": 6.4624608501118574
+      },
+      {
+        "text": "star",
+        "start": 6.488709917971663,
+        "end": 6.869321401938852
+      },
+      {
+        "text": "in",
+        "start": 6.882445935868755,
+        "end": 6.94806860551827
+      },
+      {
+        "text": "the",
+        "start": 6.974317673378076,
+        "end": 7.079313944817301
+      },
+      {
+        "text": "final",
+        "start": 7.092438478747204,
+        "end": 7.473049962714393
+      },
+      {
+        "text": "moments",
+        "start": 7.499299030574199,
+        "end": 7.919284116331097
+      },
+      {
+        "text": "of",
+        "start": 7.945533184190903,
+        "end": 8.024280387770322
+      },
+      {
+        "text": "its",
+        "start": 8.037404921700224,
+        "end": 8.181774794929158
+      },
+      {
+        "text": "life",
+        "start": 8.208023862788963,
+        "end": 8.680507084265475
+      }
+    ]
+  },
+  {
+    "object": "collapse",
+    "mood": "impact",
+    "te": "దాని మధ్య భాగం కుప్పకూలి... పై పొరలు పేలిపోవచ్చు.",
+    "en": "Its core can collapse as the outer layers blast away.",
+    "hi": "उसका केंद्र सिकुड़ता है और बाहरी परतें फट सकती हैं।",
+    "seconds": 3.72,
+    "prompt": "collapse • Its core can collapse as the outer layers blast away.",
+    "take": 0,
+    "scene": 2,
+    "start": 8.88,
+    "end": 12.6,
+    "rate": 0.84,
+    "words": [
+      {
+        "text": "Its",
+        "start": 9.04337857142857,
+        "end": 9.307614285714285
+      },
+      {
+        "text": "core",
+        "start": 9.335441666666666,
+        "end": 9.585788095238096
+      },
+      {
+        "text": "can",
+        "start": 9.599678571428571,
+        "end": 9.780482142857142
+      },
+      {
+        "text": "collapse",
+        "start": 9.808309523809523,
+        "end": 10.336780952380952
+      },
+      {
+        "text": "as",
+        "start": 10.364608333333333,
+        "end": 10.53147261904762
+      },
+      {
+        "text": "the",
+        "start": 10.55930119047619,
+        "end": 10.670560714285715
+      },
+      {
+        "text": "outer",
+        "start": 10.6845,
+        "end": 11.018279761904761
+      },
+      {
+        "text": "layers",
+        "start": 11.046057142857144,
+        "end": 11.449379761904762
+      },
+      {
+        "text": "blast",
+        "start": 11.463319047619049,
+        "end": 11.82492619047619
+      },
+      {
+        "text": "away",
+        "start": 11.852703571428572,
+        "end": 12.325570238095239
+      }
+    ]
+  },
+  {
+    "object": "pulsar",
+    "mood": "reveal",
+    "te": "మిగిలేది అత్యంత దట్టమైన న్యూట్రాన్ నక్షత్రం కావచ్చు.",
+    "en": "What's left can be an incredibly dense neutron star.",
+    "hi": "पीछे एक बेहद घना न्यूट्रॉन तारा बच सकता है।",
+    "seconds": 3.52,
+    "prompt": "pulsar • What's left can be an incredibly dense neutron star.",
+    "take": 0,
+    "scene": 2,
+    "start": 12.6,
+    "end": 16.12,
+    "rate": 0.9337594696969697,
+    "words": [
+      {
+        "text": "What's",
+        "start": 12.709324727954971,
+        "end": 13.030071140408701
+      },
+      {
+        "text": "left",
+        "start": 13.057960549667866,
+        "end": 13.378706962121596
+      },
+      {
+        "text": "can",
+        "start": 13.406551391917246,
+        "end": 13.587851829014756
+      },
+      {
+        "text": "be",
+        "start": 13.601774043912581,
+        "end": 13.741218948329191
+      },
+      {
+        "text": "an",
+        "start": 13.769108357588358,
+        "end": 13.86674163784798
+      },
+      {
+        "text": "incredibly",
+        "start": 13.880664923685412,
+        "end": 14.55000217838852
+      },
+      {
+        "text": "dense",
+        "start": 14.56396937274986,
+        "end": 14.870748590842249
+      },
+      {
+        "text": "neutron",
+        "start": 14.884670805740074,
+        "end": 15.35878433750824
+      },
+      {
+        "text": "star",
+        "start": 15.386673746767405,
+        "end": 15.916565026114295
+      }
+    ]
+  },
+  {
+    "object": "binary",
+    "mood": "story",
+    "te": "ఇప్పుడు అలాంటి రెండు నక్షత్రాలు ఒకదాని చుట్టూ మరొకటి తిరుగుతున్నాయి.",
+    "en": "Now picture two of those stellar cores orbiting each other.",
+    "hi": "अब ऐसे दो तारे एक दूसरे का चक्कर लगा रहे हैं।",
+    "seconds": 3.8,
+    "prompt": "binary • Now picture two of those stellar cores orbiting each other.",
+    "take": 0,
+    "scene": 3,
+    "start": 16.12,
+    "end": 19.92,
+    "rate": 0.84,
+    "words": [
+      {
+        "text": "Now",
+        "start": 16.24767261904762,
+        "end": 16.56017261904762
+      },
+      {
+        "text": "picture",
+        "start": 16.575053571428572,
+        "end": 17.036363095238094
+      },
+      {
+        "text": "two",
+        "start": 17.066125,
+        "end": 17.289339285714284
+      },
+      {
+        "text": "of",
+        "start": 17.31910119047619,
+        "end": 17.423267857142857
+      },
+      {
+        "text": "those",
+        "start": 17.453029761904762,
+        "end": 17.676244047619047
+      },
+      {
+        "text": "stellar",
+        "start": 17.706005952380952,
+        "end": 18.12267261904762
+      },
+      {
+        "text": "cores",
+        "start": 18.152434523809525,
+        "end": 18.539339285714284
+      },
+      {
+        "text": "orbiting",
+        "start": 18.56910119047619,
+        "end": 19.089934523809525
+      },
+      {
+        "text": "each",
+        "start": 19.104815476190474,
+        "end": 19.253625
+      },
+      {
+        "text": "other",
+        "start": 19.283386904761905,
+        "end": 19.68517261904762
+      }
+    ]
+  },
+  {
+    "object": "spiral",
+    "mood": "question",
+    "te": "అవి ఇంకా దగ్గరగా... ఇంకా వేగంగా తిరిగితే?",
+    "en": "What if they spiral closer, and faster, and faster?",
+    "hi": "अगर वे और करीब आएँ और तेज़ घूमने लगें?",
+    "seconds": 3.36,
+    "prompt": "spiral • What if they spiral closer, and faster, and faster?",
+    "take": 0,
+    "scene": 3,
+    "start": 19.92,
+    "end": 23.28,
+    "rate": 0.9577008928571429,
+    "words": [
+      {
+        "text": "What",
+        "start": 20.02337256729985,
+        "end": 20.202533933108032
+      },
+      {
+        "text": "if",
+        "start": 20.215324983102203,
+        "end": 20.30490514392262
+      },
+      {
+        "text": "they",
+        "start": 20.330488288078314,
+        "end": 20.45844159888125
+      },
+      {
+        "text": "spiral",
+        "start": 20.48406755389815,
+        "end": 20.957509735462068
+      },
+      {
+        "text": "closer",
+        "start": 20.98309287961776,
+        "end": 21.44374401118751
+      },
+      {
+        "text": "and",
+        "start": 21.610115371168863,
+        "end": 21.712486581983455
+      },
+      {
+        "text": "faster",
+        "start": 21.7380686819718,
+        "end": 22.237136818552617
+      },
+      {
+        "text": "and",
+        "start": 22.390673273511247,
+        "end": 22.49304448432584
+      },
+      {
+        "text": "faster",
+        "start": 22.518627628481532,
+        "end": 23.081651015033213
+      }
+    ]
+  },
+  {
+    "object": "nova",
+    "mood": "impact",
+    "te": "చివరికి... రెండూ ఢీకొంటాయి! పదార్థం బయటికి చిమ్ముతుంది.",
+    "en": "Then they collide! Matter bursts out into space.",
+    "hi": "फिर दोनों टकराते हैं! पदार्थ अंतरिक्ष में फैलता है।",
+    "seconds": 4.08,
+    "prompt": "nova • Then they collide! Matter bursts out into space.",
+    "take": 0,
+    "scene": 4,
+    "start": 23.28,
+    "end": 27.36,
+    "rate": 0.9341809640522876,
+    "words": [
+      {
+        "text": "Then",
+        "start": 24.09301132138836,
+        "end": 24.405628481486747
+      },
+      {
+        "text": "they",
+        "start": 24.418162455578027,
+        "end": 24.530694185558897
+      },
+      {
+        "text": "collide",
+        "start": 24.55571610411588,
+        "end": 25.11846360190216
+      },
+      {
+        "text": "Matter",
+        "start": 25.268327820278767,
+        "end": 25.693521669527193
+      },
+      {
+        "text": "bursts",
+        "start": 25.706055643618477,
+        "end": 26.106227574309923
+      },
+      {
+        "text": "out",
+        "start": 26.131204533697733,
+        "end": 26.33128996381525
+      },
+      {
+        "text": "into",
+        "start": 26.35631295282864,
+        "end": 26.593909316425254
+      },
+      {
+        "text": "space",
+        "start": 26.618931234982238,
+        "end": 27.156656814211534
+      }
+    ]
+  },
+  {
+    "object": "ejecta",
+    "mood": "reveal",
+    "te": "ఈ పదార్థంలో న్యూట్రాన్లు చాలా ఎక్కువగా ఉంటాయి.",
+    "en": "That flying debris is packed with neutrons.",
+    "hi": "इस पदार्थ में बहुत सारे न्यूट्रॉन होते हैं।",
+    "seconds": 3.0,
+    "prompt": "ejecta • That flying debris is packed with neutrons.",
+    "take": 0,
+    "scene": 4,
+    "start": 27.36,
+    "end": 30.36,
+    "rate": 0.8742638888888888,
+    "words": [
+      {
+        "text": "That",
+        "start": 27.47676451618028,
+        "end": 27.744847188904952
+      },
+      {
+        "text": "flying",
+        "start": 27.77463453381416,
+        "end": 28.161864298536862
+      },
+      {
+        "text": "debris",
+        "start": 28.19165164344607,
+        "end": 28.608668753077986
+      },
+      {
+        "text": "is",
+        "start": 28.638456097987195,
+        "end": 28.787390534894435
+      },
+      {
+        "text": "packed",
+        "start": 28.817177879803644,
+        "end": 29.18953799227922
+      },
+      {
+        "text": "with",
+        "start": 29.21932533718843,
+        "end": 29.368259774095666
+      },
+      {
+        "text": "neutrons",
+        "start": 29.398047119004875,
+        "end": 30.142720447360478
+      }
+    ]
+  },
+  {
+    "object": "catcher",
+    "mood": "story",
+    "te": "అణు కేంద్రకాలు వాటిని చకచకా పట్టుకుంటాయి.",
+    "en": "Atomic nuclei capture those neutrons in rapid succession.",
+    "hi": "परमाणु के नाभिक तेज़ी से न्यूट्रॉन पकड़ते हैं।",
+    "seconds": 2.84,
+    "prompt": "catcher • Atomic nuclei capture those neutrons in rapid succession.",
+    "take": 0,
+    "scene": 5,
+    "start": 30.36,
+    "end": 33.2,
+    "rate": 1.2640845070422535,
+    "words": [
+      {
+        "text": "Atomic",
+        "start": 30.439108635097494,
+        "end": 30.83465181058496
+      },
+      {
+        "text": "nuclei",
+        "start": 30.85442896935933,
+        "end": 31.21041782729805
+      },
+      {
+        "text": "capture",
+        "start": 31.230194986072423,
+        "end": 31.55651810584958
+      },
+      {
+        "text": "those",
+        "start": 31.576295264623955,
+        "end": 31.73451253481894
+      },
+      {
+        "text": "neutrons",
+        "start": 31.754289693593314,
+        "end": 32.14983286908078
+      },
+      {
+        "text": "in",
+        "start": 32.15972144846796,
+        "end": 32.258607242339835
+      },
+      {
+        "text": "rapid",
+        "start": 32.2783844011142,
+        "end": 32.52559888579387
+      },
+      {
+        "text": "succession",
+        "start": 32.54537604456824,
+        "end": 33.049693593314764
+      }
+    ]
+  },
+  {
+    "object": "decay",
+    "mood": "reveal",
+    "te": "అలా బరువెక్కిన కొన్ని కేంద్రకాలు మారుతూ... బంగారంగా మారతాయి!",
+    "en": "Some of those heavy nuclei gradually transform into gold!",
+    "hi": "इनमें से कुछ भारी नाभिक बदलकर सोना बन जाते हैं!",
+    "seconds": 4.24,
+    "prompt": "decay • Some of those heavy nuclei gradually transform into gold!",
+    "take": 0,
+    "scene": 5,
+    "start": 33.2,
+    "end": 37.44,
+    "rate": 0.84,
+    "words": [
+      {
+        "text": "Some",
+        "start": 33.32231904761905,
+        "end": 33.66334047619048
+      },
+      {
+        "text": "of",
+        "start": 33.678866666666664,
+        "end": 33.78739761904762
+      },
+      {
+        "text": "those",
+        "start": 33.81835119047619,
+        "end": 34.050890476190474
+      },
+      {
+        "text": "heavy",
+        "start": 34.08189285714286,
+        "end": 34.4074380952381
+      },
+      {
+        "text": "nuclei",
+        "start": 34.43839047619048,
+        "end": 35.01195119047619
+      },
+      {
+        "text": "gradually",
+        "start": 35.04295357142857,
+        "end": 35.66299285714286
+      },
+      {
+        "text": "transform",
+        "start": 35.69399523809524,
+        "end": 36.42256666666667
+      },
+      {
+        "text": "into",
+        "start": 36.43804285714286,
+        "end": 36.67058214285714
+      },
+      {
+        "text": "gold",
+        "start": 36.70153571428571,
+        "end": 37.213092857142854
+      }
+    ]
+  },
+  {
+    "object": "nebula",
+    "mood": "story",
+    "te": "ఇలాంటి పదార్థం మన సౌర కుటుంబం ఏర్పడిన మేఘంలో కలిసింది.",
+    "en": "Material like this mixed into the cloud that formed our solar system.",
+    "hi": "ऐसा पदार्थ उस बादल में मिला जिससे हमारा सौरमंडल बना।",
+    "seconds": 3.8,
+    "prompt": "nebula • Material like this mixed into the cloud that formed our solar system.",
+    "take": 0,
+    "scene": 6,
+    "start": 37.44,
+    "end": 41.24,
+    "rate": 0.9973684210526316,
+    "words": [
+      {
+        "text": "Material",
+        "start": 37.540263852242745,
+        "end": 38.06664907651715
+      },
+      {
+        "text": "like",
+        "start": 38.091715039577835,
+        "end": 38.27970976253298
+      },
+      {
+        "text": "this",
+        "start": 38.304775725593665,
+        "end": 38.50530343007915
+      },
+      {
+        "text": "mixed",
+        "start": 38.517836411609494,
+        "end": 38.81862796833773
+      },
+      {
+        "text": "into",
+        "start": 38.84369393139841,
+        "end": 38.994089709762534
+      },
+      {
+        "text": "the",
+        "start": 39.01915567282322,
+        "end": 39.131952506596306
+      },
+      {
+        "text": "cloud",
+        "start": 39.15701846965699,
+        "end": 39.457810026385225
+      },
+      {
+        "text": "that",
+        "start": 39.48287598944591,
+        "end": 39.63327176781002
+      },
+      {
+        "text": "formed",
+        "start": 39.65833773087071,
+        "end": 40.009261213720315
+      },
+      {
+        "text": "our",
+        "start": 40.034327176781,
+        "end": 40.15965699208443
+      },
+      {
+        "text": "solar",
+        "start": 40.18472295514512,
+        "end": 40.560712401055405
+      },
+      {
+        "text": "system",
+        "start": 40.585778364116095,
+        "end": 41.049498680738786
+      }
+    ]
+  },
+  {
+    "object": "world",
+    "mood": "reveal",
+    "te": "అవి కలుస్తూ భూమి ఏర్పడింది. అందులో బంగారం కూడా ఉంది!",
+    "en": "Those rocks came together to form Earth, with gold inside!",
+    "hi": "उनसे मिलकर धरती बनी। उसमें सोना भी था!",
+    "seconds": 4.24,
+    "prompt": "world • Those rocks came together to form Earth, with gold inside!",
+    "take": 0,
+    "scene": 6,
+    "start": 41.24,
+    "end": 45.48,
+    "rate": 0.84,
+    "words": [
+      {
+        "text": "Those",
+        "start": 41.393319047619045,
+        "end": 41.71886428571428
+      },
+      {
+        "text": "rocks",
+        "start": 41.74986666666666,
+        "end": 42.137415476190476
+      },
+      {
+        "text": "came",
+        "start": 42.15289285714286,
+        "end": 42.38543214285714
+      },
+      {
+        "text": "together",
+        "start": 42.400908333333334,
+        "end": 42.89693928571428
+      },
+      {
+        "text": "to",
+        "start": 42.92794166666666,
+        "end": 43.05194880952381
+      },
+      {
+        "text": "form",
+        "start": 43.08295238095238,
+        "end": 43.42397380952381
+      },
+      {
+        "text": "Earth",
+        "start": 43.45497619047619,
+        "end": 43.76499523809524
+      },
+      {
+        "text": "with",
+        "start": 43.98200952380952,
+        "end": 44.183546428571425
+      },
+      {
+        "text": "gold",
+        "start": 44.2145,
+        "end": 44.57104761904762
+      },
+      {
+        "text": "inside",
+        "start": 44.60204880952381,
+        "end": 45.22208809523809
+      }
+    ]
+  },
+  {
+    "object": "magma",
+    "mood": "story",
+    "te": "రాళ్ల పగుళ్లలో వేడి ద్రవాలు బంగారాన్ని మోసుకెళ్తాయి.",
+    "en": "Deep in rock, hot fluids can carry gold through cracks.",
+    "hi": "चट्टानों की दरारों में गर्म तरल सोना ले जाते हैं।",
+    "seconds": 3.48,
+    "prompt": "magma • Deep in rock, hot fluids can carry gold through cracks.",
+    "take": 0,
+    "scene": 7,
+    "start": 45.48,
+    "end": 48.96,
+    "rate": 0.9956896551724138,
+    "words": [
+      {
+        "text": "Deep",
+        "start": 45.580432900432896,
+        "end": 45.86917748917749
+      },
+      {
+        "text": "in",
+        "start": 45.8817316017316,
+        "end": 46.00727272727272
+      },
+      {
+        "text": "rock",
+        "start": 46.03238095238095,
+        "end": 46.346233766233766
+      },
+      {
+        "text": "hot",
+        "start": 46.647532467532464,
+        "end": 46.79818181818182
+      },
+      {
+        "text": "fluids",
+        "start": 46.823290043290044,
+        "end": 47.237575757575755
+      },
+      {
+        "text": "can",
+        "start": 47.26268398268398,
+        "end": 47.42588744588744
+      },
+      {
+        "text": "carry",
+        "start": 47.45099567099567,
+        "end": 47.727186147186146
+      },
+      {
+        "text": "gold",
+        "start": 47.75229437229437,
+        "end": 48.00337662337662
+      },
+      {
+        "text": "through",
+        "start": 48.028484848484844,
+        "end": 48.21679653679654
+      },
+      {
+        "text": "cracks",
+        "start": 48.241904761904756,
+        "end": 48.76917748917749
+      }
+    ]
+  },
+  {
+    "object": "crystal",
+    "mood": "reveal",
+    "te": "పరిస్థితులు మారితే... అక్కడే బంగారం పొరలుగా పేరుకుపోవచ్చు.",
+    "en": "When conditions change, gold can build up there in veins.",
+    "hi": "हालात बदलने पर वहीं सोना जम सकता है।",
+    "seconds": 4.04,
+    "prompt": "crystal • When conditions change, gold can build up there in veins.",
+    "take": 0,
+    "scene": 7,
+    "start": 48.96,
+    "end": 53.0,
+    "rate": 0.8619224422442244,
+    "words": [
+      {
+        "text": "When",
+        "start": 49.07843641028096,
+        "end": 49.305061209017374
+      },
+      {
+        "text": "conditions",
+        "start": 49.33527506437563,
+        "end": 49.99997060067965
+      },
+      {
+        "text": "change",
+        "start": 50.015054324414876,
+        "end": 50.528682904322025
+      },
+      {
+        "text": "gold",
+        "start": 50.74017757143541,
+        "end": 51.0574427760494
+      },
+      {
+        "text": "can",
+        "start": 51.08765663140765,
+        "end": 51.284067574785816
+      },
+      {
+        "text": "build",
+        "start": 51.31423270186187,
+        "end": 51.6012840511176
+      },
+      {
+        "text": "up",
+        "start": 51.63149906667305,
+        "end": 51.782566023069926
+      },
+      {
+        "text": "there",
+        "start": 51.797648586607956,
+        "end": 52.00914209352415
+      },
+      {
+        "text": "in",
+        "start": 52.0393559488824,
+        "end": 52.145126486383
+      },
+      {
+        "text": "veins",
+        "start": 52.17534150193845,
+        "end": 52.77961048772316
+      }
+    ]
+  },
+  {
+    "object": "forge",
+    "mood": "story",
+    "te": "ఆ బంగారాన్ని కరిగించి ఉంగరం చేస్తే...",
+    "en": "Now melt that gold and shape it into a ring.",
+    "hi": "उस सोने को पिघलाकर अंगूठी बनाएँ तो...",
+    "seconds": 2.76,
+    "prompt": "forge • Now melt that gold and shape it into a ring.",
+    "take": 0,
+    "scene": 8,
+    "start": 53.0,
+    "end": 55.76,
+    "rate": 0.9610507246376812,
+    "words": [
+      {
+        "text": "Now",
+        "start": 53.104052780395854,
+        "end": 53.40320452403393
+      },
+      {
+        "text": "melt",
+        "start": 53.41621112158341,
+        "end": 53.66333647502356
+      },
+      {
+        "text": "that",
+        "start": 53.689349670122525,
+        "end": 53.87144203581527
+      },
+      {
+        "text": "gold",
+        "start": 53.89745523091423,
+        "end": 54.22262016965127
+      },
+      {
+        "text": "and",
+        "start": 54.24863336475023,
+        "end": 54.33967954759661
+      },
+      {
+        "text": "shape",
+        "start": 54.36569274269557,
+        "end": 54.67785108388313
+      },
+      {
+        "text": "it",
+        "start": 54.69085768143261,
+        "end": 54.80791705937794
+      },
+      {
+        "text": "into",
+        "start": 54.83393025447691,
+        "end": 55.08105560791706
+      },
+      {
+        "text": "a",
+        "start": 55.10706880301602,
+        "end": 55.17210179076343
+      },
+      {
+        "text": "ring",
+        "start": 55.1981149858624,
+        "end": 55.56229971724788
+      }
+    ]
+  },
+  {
+    "object": "pendant",
+    "mood": "question",
+    "te": "మీ నగలో నక్షత్రాల కథ! ఊహించారా? కామెంట్ చేయండి.",
+    "en": "A star in your jewelry! Surprised? Comment below.",
+    "hi": "आपके गहने में तारों की कहानी! हैरान हुए? बताइए।",
+    "seconds": 4.24,
+    "prompt": "pendant • A star in your jewelry! Surprised? Comment below.",
+    "take": 0,
+    "scene": 8,
+    "start": 55.76,
+    "end": 60.0,
+    "rate": 1.2471698113207548,
+    "words": [
+      {
+        "text": "A",
+        "start": 55.839379727685326,
+        "end": 55.927812753403934
+      },
+      {
+        "text": "star",
+        "start": 55.94749090771558,
+        "end": 56.25211341906203
+      },
+      {
+        "text": "in",
+        "start": 56.26193645990923,
+        "end": 56.34054724659607
+      },
+      {
+        "text": "your",
+        "start": 56.36019172465961,
+        "end": 56.478091467473526
+      },
+      {
+        "text": "jewelry",
+        "start": 56.49773674735249,
+        "end": 56.969404674735244
+      },
+      {
+        "text": "Surprised",
+        "start": 57.666282511346445,
+        "end": 58.304995052950076
+      },
+      {
+        "text": "Comment",
+        "start": 59.00264183055975,
+        "end": 59.42516488653555
+      },
+      {
+        "text": "below",
+        "start": 59.43498712556732,
+        "end": 59.84768794251134
+      }
+    ]
+  }
+]
